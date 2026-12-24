@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi there, I'm Ravivarman 👋
 
-<!--
-**ravi-cybersec/ravi-cybersec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### BE CSE (Cyber Security) Student | Aspiring Cyber Security Analyst
 
-Here are some ideas to get you started:
+🔐 Passionate about Cyber Security, Ethical Hacking, and Network Security.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+- 🎓 BE Computer Science and Engineering (Cyber Security)
+- 🌱 Learning Cyber Security and Ethical Hacking
+- 🐧 Exploring Linux and Kali Linux
+- 🎯 Aspiring Cyber Security Analyst
+- 💻 Building practical security projects
+
+## 🛠️ Tools & Technologies
+- Kali Linux
+- Nmap
+- Wireshark
+- Burp Suite
+- Git & GitHub
+
+## 📚 Currently Learning
+- Computer Networks
+- Linux Fundamentals
+- Web Application Security
+- Vulnerability Assessment
+
+## 🚀 Goals
+- Build real-world Cyber Security projects
+- Improve practical security skills
+- Become a Cyber Security Professional
+
+**PRIVACY IS A MYTH.** 🔥
